@@ -1,0 +1,14 @@
+{
+  "name": "software-team",
+  "owner": {
+    "name": "Software Team plugin"
+  },
+  "plugins": [
+    {
+      "name": "software-team",
+      "source": "./plugins/software-team",
+      "description": "A full AI software team for Claude Code: requirements analyst, backend engineer, UI/UX engineer, code reviewer, QA tester, DevOps engineer, technical writer and video producer, plus /team to run them in order and /team-office for a live office page.",
+      "version": "1.4.0"
+    }
+  ]
+}

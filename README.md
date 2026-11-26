@@ -1,43 +1,44 @@
-# Software Team plugin
+# Software Team for Claude Code
 
-A complete AI software team for Claude Code and Claude Cowork.
+A full AI software team that works inside Claude Code. You describe what you want; the team plans it, builds it, reviews it, tests it and documents it.
 
-| Member | Role |
+| Member | What it does |
 |---|---|
-| requirements-analyst | Turns a business need into a spec with roles, screens, rules, edge cases and acceptance criteria |
-| backend-engineer | APIs, database, business rules, import/export |
-| ui-ux-engineer | Screens, layout, accessibility, polish (uses the `impeccable` skill if installed) |
-| code-reviewer | Read-only review for bugs, security and data-loss risks |
-| qa-tester | Runs the app, tests flows and edge cases against the acceptance criteria |
-| devops-engineer | Install, auto-start, backups, safe updates and rollback |
-| technical-writer | User guide (English/Arabic), admin guide, README, release notes (Word/PDF) |
-| video-producer | Animated videos on any topic (MP4), captions, optional English/Arabic voiceover |
+| Requirements Analyst | Turns your idea into a clear spec and asks the right questions |
+| Backend Engineer | Builds APIs, data and business rules |
+| UI/UX Engineer | Builds the screens people use |
+| Code Reviewer | Reads the code to catch bugs and security problems |
+| QA Tester | Uses the app like a real user and tries to break it |
+| DevOps Engineer | Installs the app, keeps it running and backed up |
+| Technical Writer | Writes user and admin guides (English/Arabic, Word/PDF) |
+| Video Producer | Makes animated videos on any topic (MP4) |
 
-## Usage
+## Install (2 commands in Claude Code)
 
 ```
-/team <describe the feature you want>
+/plugin marketplace add OWNER/REPO
 ```
 
-Runs: Plan (stops for your approval) -> Build -> Review -> Test -> Release (only if asked) -> short final report.
+```
+/plugin install software-team@software-team
+```
 
-You can also call any member directly, e.g. "Use the qa-tester to test the login page."
+Replace `OWNER/REPO` with this repository's GitHub path (for example `jane/software-team`).
 
-## What's new in 1.4
-- **Your own team office:** run `/team-office` once. It creates your own private live office page (8 desks, Now board, team chat, notes to the Team Lead, past projects) and connects `/team` to it, so you can watch your team work. Each person gets their own office; share it from the page's Share menu if you want others to watch.
+## Use
 
-## What's new in 1.3
-- **New member: Video Producer.** Give it any topic (a policy, a process, an announcement, results, a tool demo) and it writes the script, shows it to you, then builds an animated video that exports to MP4, with captions and optional English/Arabic voiceover (ElevenLabs). It cannot film people or generate realistic AI footage.
+- **Run the whole team on a feature:** `/team Add an Excel export of KPI scores for HR managers`
+  The team sizes the job (small, medium, large), stops after the plan for your approval, then builds, reviews and tests.
+- **Call one member:** "Use the qa-tester to test the login page."
+- **Watch your team work (optional):** run `/team-office` once. It creates your own private live office page and connects `/team` to it. Needs the Claude desktop app with Artifacts.
 
-## What's new in 1.2 (uses fewer tokens)
-- **Cheaper models:** six members run on Sonnet; only the Code Reviewer keeps the session's model. Each member has a set effort level.
-- **Job sizing:** `/team` classifies each request as Small, Medium or Large and runs only the steps that size needs. Small changes skip the team entirely.
-- **Lean briefs:** agents get file paths instead of pasted files; review and re-test cover only what changed; minor items go to the final report instead of extra fix rounds.
+## Good to know
 
-## What's new in 1.1
-- **Alerts:** the Team Lead sends a notification when it needs your approval, when someone is blocked, and when the project is done.
-- **Project memory:** each project gets a short `CLAUDE.md` (stack, how to run it, conventions, lessons learned) so the team starts informed and doesn't repeat mistakes.
+- Everything runs on **your own** Claude account and computer, using your own usage.
+- Nothing from the author's account, projects or office is included: the office template starts empty.
+- The Video Producer's voiceover needs your own ElevenLabs connection and spends your ElevenLabs credits; it asks before generating.
+- The team can be wrong: always review the spec it asks you to approve and the final report.
 
-## Notes
-- The UI/UX Engineer works best with the `impeccable` skill installed; without it, it still follows its own design rules.
-- The Technical Writer uses the built-in docx and pdf skills for Word/PDF output.
+## Requirements
+
+- Claude Code (desktop app Code tab, terminal or IDE extension) with a Claude plan that includes it.
