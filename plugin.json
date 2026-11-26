@@ -1,0 +1,6 @@
+{
+  "name": "software-team",
+  "version": "1.4.0",
+  "description": "A full software development team: requirements analyst, backend engineer, UI/UX engineer, code reviewer, QA tester, DevOps engineer and technical writer, plus a /team command that runs them in order with an approval checkpoint.",
+  "keywords": ["software", "development", "team", "code-review", "qa", "ui-ux", "backend", "devops", "documentation"]
+}
